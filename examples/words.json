@@ -1,0 +1,10 @@
+[
+  {"at": 0.34, "text": "Meet"},
+  {"at": 0.66, "text": "me"},
+  {"at": 1.04, "text": "after", "break": "line"},
+  {"at": 1.68, "text": "midnight", "break": "line"},
+  {"at": 3.58, "text": "under", "break": "page"},
+  {"at": 4.04, "text": "the", "break": "line"},
+  {"at": 4.62, "text": "neon"},
+  {"at": 5.31, "text": "lights", "break": "line"}
+]
