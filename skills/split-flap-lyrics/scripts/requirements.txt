@@ -1,0 +1,6 @@
+numpy>=1.24
+Pillow>=10.2
+moderngl>=5.10
+imageio-ffmpeg>=0.5
+fonttools>=4.41
+regex>=2023.10
