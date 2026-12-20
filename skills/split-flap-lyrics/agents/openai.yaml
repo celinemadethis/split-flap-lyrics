@@ -1,0 +1,4 @@
+interface:
+  display_name: "Split-Flap Lyrics"
+  short_description: "Make cinematic split-flap lyric videos from a song clip"
+  default_prompt: "Use $split-flap-lyrics to make a split-flap lyric video from this YouTube link and time range."
